@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>AE Claude Bridge</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 12px;
+            color: #ccc;
+            background: #232323;
+            margin: 0;
+            padding: 10px;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+        .title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #eee;
+        }
+        #status {
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 11px;
+            background: #2a5a2a;
+            color: #8f8;
+        }
+        #stats {
+            color: #999;
+            font-size: 11px;
+            margin-bottom: 6px;
+        }
+        #log {
+            font-family: "SF Mono", "Menlo", monospace;
+            font-size: 10px;
+            color: #888;
+            white-space: pre-wrap;
+            max-height: 120px;
+            overflow-y: auto;
+            background: #1a1a1a;
+            padding: 6px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <span class="title">Claude Bridge</span>
+        <span id="status">Connecting...</span>
+    </div>
+    <div id="stats">Processed: 0 | Errors: 0</div>
+    <div id="log"></div>
+
+    <script src="js/CSInterface.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
